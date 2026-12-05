@@ -1,23 +1,25 @@
-# Smart Automatic Pet Feeder
+# Smart Pet Environment Monitor
 
 ## Project Overview
 
-The Smart Automatic Pet Feeder is an Arduino-based project designed to help pet owners manage their pets feeding routines.
+The Smart Pet Environment Monitor is an Arduino-based project designed to monitor environmental conditions around pets in real time.
 
-The system uses sensors and a servo motor to monitor food availability and dispense food automatically. A Node-RED dashboard allows the owner to monitor feeding activity and control the feeder.
+It uses sensors to measure temperature, humidity, light intensity and nearby distance. The collected data is sent to a Node-RED dashboard, where users can monitor measurements, view trends and receive alerts.
 
 ## Target User
 
-Pet owners who want to manage their pets feeding routines more easily.
+Pet owners who want to keep track of the environment in which their pets spend time.
 
 ## Main Features
 
-- Automatic food dispensing using a servo motor.
-- Food-level monitoring using an ultrasonic sensor.
-- Feeding history and daily feeding count.
-- Manual feeding control through Node-RED.
-- Low-food alerts.
-- Refill detection.
+- Temperature and humidity monitoring using a DHT11 sensor.
+- Light intensity monitoring using an LDR sensor.
+- Distance monitoring using an ultrasonic sensor.
+- Live data visualisation through a Node-RED dashboard.
+- Charts showing measurement history.
+- Minimum, maximum and average statistics.
+- Alerts when measurements pass configured thresholds.
+- LED and buzzer alerts.
 
 ## Technologies
 
@@ -26,7 +28,8 @@ Pet owners who want to manage their pets feeding routines more easily.
 - Node-RED
 - Serial communication
 - GitHub
+- DHT11, LDR and HC-SR04 sensors
 
 ## Project Status
 
-Planning and preparation phase.
+Project development and implementation in progress.
