@@ -1,1 +1,608 @@
-
+[
+    {
+        "id": "da821ac2ef926313",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "6dd60c96ba27f37a",
+        "type": "tab",
+        "label": "Flow 2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "99a09e88a57125d9",
+        "type": "tab",
+        "label": "Flow 3",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "30b1157991b15486",
+        "type": "tab",
+        "label": "Flow 4",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "a09bf032d8bbc6a6",
+        "type": "ui_tab",
+        "name": "Page 1",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "98a5ef6ecea1ccdc",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "79c0b5c725434565",
+        "type": "ui_group",
+        "name": "Home 1",
+        "tab": "a09bf032d8bbc6a6",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "217f3a0f6d222314",
+        "type": "ui_group",
+        "name": "HOME2",
+        "tab": "",
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "ad676f5a0d60a14c",
+        "type": "ui_group",
+        "name": "Page 2",
+        "tab": "",
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "3d28b37f49089369",
+        "type": "ui_tab",
+        "name": "Page 2",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "e802aaa1175befa9",
+        "type": "ui_group",
+        "name": "Home 2",
+        "tab": "3d28b37f49089369",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "708fb8092bd30c7f",
+        "type": "serial-port",
+        "name": "",
+        "serialport": "/dev/tty.usbmodem1301",
+        "serialbaud": "9600",
+        "databits": 8,
+        "parity": "none",
+        "stopbits": 1,
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "\\n",
+        "responsetimeout": 10000
+    },
+    {
+        "id": "ade248664fa8925a",
+        "type": "ui_tab",
+        "name": "Smart Environment Monitor",
+        "icon": "dashboard",
+        "order": 3,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "79cb08e4b6310b2f",
+        "type": "ui_group",
+        "name": "Live Sensor Readings",
+        "tab": "ade248664fa8925a",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "870f9cc4aaa3b0bc",
+        "type": "inject",
+        "z": "da821ac2ef926313",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 120,
+        "y": 160,
+        "wires": [
+            [
+                "71a3e062ba6f6d29"
+            ]
+        ]
+    },
+    {
+        "id": "71a3e062ba6f6d29",
+        "type": "function",
+        "z": "da821ac2ef926313",
+        "name": "function 1",
+        "func": "let number = 10;\n\n\nmsg.payload = number - 15;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 160,
+        "wires": [
+            [
+                "57da5bb5da4d830d"
+            ]
+        ]
+    },
+    {
+        "id": "57da5bb5da4d830d",
+        "type": "debug",
+        "z": "da821ac2ef926313",
+        "name": "debug 1",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 480,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "21064c534171dfc4",
+        "type": "inject",
+        "z": "6dd60c96ba27f37a",
+        "name": "ButtonToStart",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "20",
+        "payloadType": "num",
+        "x": 150,
+        "y": 160,
+        "wires": [
+            [
+                "32abf7b4092d489c",
+                "81e7faca1289c8f1"
+            ]
+        ]
+    },
+    {
+        "id": "32abf7b4092d489c",
+        "type": "ui_text",
+        "z": "6dd60c96ba27f37a",
+        "group": "79c0b5c725434565",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "text",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 350,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "81e7faca1289c8f1",
+        "type": "ui_text",
+        "z": "6dd60c96ba27f37a",
+        "group": "e802aaa1175befa9",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "text",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 350,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "b185d8bcab22a781",
+        "type": "serial in",
+        "z": "30b1157991b15486",
+        "name": "Serial in",
+        "serial": "708fb8092bd30c7f",
+        "x": 170,
+        "y": 60,
+        "wires": [
+            [
+                "bf226ab1117a923f",
+                "c076aed762ec90e3"
+            ]
+        ]
+    },
+    {
+        "id": "bf226ab1117a923f",
+        "type": "debug",
+        "z": "30b1157991b15486",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 380,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "bb25e6539799eb94",
+        "type": "ui_gauge",
+        "z": "30b1157991b15486",
+        "name": "",
+        "group": "79cb08e4b6310b2f",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Temperature",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "50",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 130,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "43284d0d64ab7c86",
+        "type": "ui_gauge",
+        "z": "30b1157991b15486",
+        "name": "",
+        "group": "79cb08e4b6310b2f",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Humidity",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 300,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "c076aed762ec90e3",
+        "type": "function",
+        "z": "30b1157991b15486",
+        "name": "function 2",
+        "func": "let data = String(msg.payload).trim();\nlet values = data.split(\",\");\n\nif (values.length !== 4 || values[0] !== \"DATA\") {\n    return null;\n}\n\nlet temperature = Number(values[1]);\nlet humidity = Number(values[2]);\nlet gsr = Number(values[3]);\n\nreturn [\n    { payload: temperature, topic: \"Temperature\" },\n    { payload: humidity, topic: \"Humidity\" },\n    { payload: gsr, topic: \"GSR\" }\n];\n",
+        "outputs": 3,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 180,
+        "y": 120,
+        "wires": [
+            [
+                "bb25e6539799eb94",
+                "c2d8d5da81460cbe"
+            ],
+            [
+                "43284d0d64ab7c86",
+                "c2d8d5da81460cbe"
+            ],
+            [
+                "be16336769b9891a",
+                "7757f8425e269912"
+            ]
+        ]
+    },
+    {
+        "id": "c2d8d5da81460cbe",
+        "type": "ui_chart",
+        "z": "30b1157991b15486",
+        "name": "",
+        "group": "79cb08e4b6310b2f",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "label": "Environmental History",
+        "chartType": "line",
+        "legend": "true",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 200,
+        "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "be16336769b9891a",
+        "type": "ui_gauge",
+        "z": "30b1157991b15486",
+        "name": "",
+        "group": "79cb08e4b6310b2f",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "GSR",
+        "label": "raw",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "1023",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 210,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "7757f8425e269912",
+        "type": "ui_chart",
+        "z": "30b1157991b15486",
+        "name": "",
+        "group": "79cb08e4b6310b2f",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "label": "GSR History",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 210,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "af3d8a410ba9c11e",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "node-red-node-serialport": "2.1.0"
+        }
+    }
+]
