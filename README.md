@@ -1,61 +1,53 @@
 # Smart Environment Monitor
 
-## Project Overview
+## 1. Project Overview
 
-The Smart Environment Monitor is an Arduino-based system that monitors room conditions and changes in skin conductance.
+The Smart Environment Monitor is an Arduino-based project that measures environmental conditions and displays the readings in real time through a Node-RED dashboard.
 
-It combines a DHT11 sensor, which measures temperature and humidity, with a GSR V1.2 sensor that uses two finger electrodes to detect changes in the electrical conductance of the skin.
+The system uses a DHT11 sensor to measure room temperature and humidity, and a GSR sensor to measure changes in skin electrical conductance. The collected data is sent from the Arduino UNO to Node-RED through a USB serial connection.
 
-An Arduino UNO collects the measurements and sends them to Node-RED through a USB serial connection. Node-RED processes the incoming data and displays live readings and historical charts through a dashboard.
+## 2. Selected Tier
 
-The system helps users observe environmental conditions and changes in their body's skin conductance response.
+**Tier 1 – Foundation (intended target)**
 
-## Project Goals
+The submitted project is a working prototype, but it does not yet fulfil every Tier 1 requirement. The implemented features and remaining improvements are described in this README.
 
-- Monitor room temperature and humidity.
-- Measure changes in skin conductance using finger electrodes.
-- Transfer sensor readings from Arduino to Node-RED.
-- Display real-time measurements through a dashboard.
-- Visualise measurement history through charts.
-
-## Hardware Components
+## 3. Hardware Components
 
 - Arduino UNO R3
 - DHT11 temperature and humidity sensor
-- GSR V1.2 sensor with two finger electrodes
+- GSR V1.2 sensor with finger electrodes
 - Breadboard
 - Jumper wires
 - USB cable
 
-The DHT11 is part of the Arduino starter kit. The GSR sensor is an additional component.
+The GSR sensor is an additional component and is not part of the Arduino starter kit.
 
-## Sensor Connections
+## 4. Sensor Connections
 
-### DHT11
+**DHT11 sensor**
 - VCC → 5V
-- OUT → Digital pin 2
+- DATA → Digital pin 2
 - GND → GND
 
-### GSR V1.2
-- Red → 5V
-- Black → GND
-- Yellow (signal) → Analog pin A1
-- White → Not connected
+**GSR sensor**
+- VCC → 5V
+- GND → GND
+- Signal → Analog pin A1
 
-## Software and Technologies
+## 5. Software and Technologies
 
 - Arduino IDE
-- Arduino UNO
+- Arduino C++
 - Node-RED
-- Node-RED Dashboard 3.6.6
-- Serial communication
-- `node-red-node-serialport`
+- Node-RED Dashboard
+- Serial communication over USB
 
-## Data Communication
+## 6. Data Communication
 
-The Arduino sends sensor measurements to Node-RED through the serial port at 9600 baud.
+The Arduino reads the sensor values and sends them to Node-RED using serial communication at 9600 baud.
 
-The message format is:
+The data follows this format:
 
 `DATA,temperature,humidity,gsr`
 
@@ -63,57 +55,59 @@ Example:
 
 `DATA,23.80,46.00,678`
 
-Node-RED receives the messages, validates their format, separates the individual values and sends them to the dashboard widgets.
+Node-RED receives the messages, checks their format, separates the values and sends them to the dashboard. Messages that do not follow the expected format are ignored.
 
-The GSR sensor produces a raw analog reading between 0 and 1023. This represents the Arduino UNO's 10-bit analog-to-digital conversion range. Changes in this reading can reflect changes in skin conductance, but they are not a direct medical measurement of stress.
+## 7. Dashboard
 
-## Node-RED Dashboard
+The Node-RED dashboard is called **Smart Environment Monitor** and contains a group called **Live Sensor Readings**.
 
-The dashboard is called **Smart Environment Monitor**.
+It displays:
+- Live temperature readings in °C.
+- Live humidity readings in %.
+- Live GSR readings as raw analog values.
+- Historical temperature and humidity charts.
+- A historical GSR chart.
 
-It includes:
+The dashboard allows users to observe current measurements and changes over time.
 
-- Live temperature gauge.
-- Live humidity gauge.
-- Live GSR gauge.
-- Environmental history chart for temperature and humidity.
-- GSR history chart.
+## 8. GSR Sensor Values
 
-The gauges display current readings, while the charts allow users to observe changes over time.
+The GSR sensor is connected to analog pin A1. The Arduino UNO converts the analog signal into a raw digital value between 0 and 1023 using its 10-bit ADC.
 
-## How to Run the Project
+The dashboard displays this raw value. Changes in the reading can indicate changes in skin conductance, but the sensor does not provide a medical diagnosis or a direct measurement of stress.
 
-1. Connect the Arduino UNO to the computer using USB.
-2. Open the Arduino sketch in Arduino IDE.
-3. Upload the sketch to the Arduino.
-4. Close the Arduino Serial Monitor.
-5. Start Node-RED using the terminal command `node-red`.
-6. Open `http://127.0.0.1:1880`.
-7. Import `flows.json` if the flow is not already loaded.
-8. Select the active Arduino serial port and set the baud rate to 9600.
-9. Deploy the flow.
-10. Open the dashboard at `http://127.0.0.1:1880/ui`.
+## 9. Live Statistics
 
-The serial port may change when the Arduino is disconnected and reconnected.
+The current dashboard displays live temperature, humidity and GSR readings, together with historical charts.
 
-## Development and Reflection
+At this stage, it does not calculate rolling minimum, maximum or average statistics. These would be useful for identifying changes and trends in the measurements and are planned as future improvements.
 
-The original goal was to create a system that measures real-world information, processes the readings and presents useful results through a dashboard.
+## 10. How to Run the Project
 
-During development, several challenges occurred. These included configuring the Arduino environment, connecting the sensors, troubleshooting serial communication and setting up Node-RED.
+1. Connect the Arduino UNO to the computer using the USB cable.
+2. Open the Arduino sketch from the `/arduino` folder in the Arduino IDE.
+3. Upload the sketch to the Arduino UNO.
+4. Close the Arduino Serial Monitor so Node-RED can access the serial port.
+5. Open Node-RED.
+6. Import the flow from `/node-red/flows.json`.
+7. Select the correct Arduino serial port and set the baud rate to 9600.
+8. Deploy the flow.
+9. Open the dashboard at `http://localhost:1880/ui`.
 
-One of the biggest challenges was connecting the GSR sensor because its Grove connector did not directly match the available jumper wires. The connections were tested and adjusted until the sensor readings worked correctly.
+The dashboard should now display the incoming sensor readings.
 
-After troubleshooting, the Arduino successfully collected temperature, humidity and GSR readings. Node-RED received the data and displayed the measurements through live gauges and historical charts.
+## 11. Project Reflection and Future Improvements
 
-This project helped develop practical skills in hardware connections, sensor measurements, serial communication, data processing and dashboard development.
+Building this project helped me understand how hardware and software can work together to collect, process and visualise real-world data.
 
-Further development could include additional starter-kit sensors, automated physical feedback, live statistical analysis, adjustable thresholds, alerts and additional dashboard controls.
+I gained practical experience with Arduino, sensors, serial communication and Node-RED. I also learned how to troubleshoot hardware connections and configure a live dashboard.
 
-## Sources and Tools
+Future improvements could include adding more sensors, calculating live statistics, introducing threshold alerts and displaying both raw and converted analog values.
 
-- ELEGOO Arduino Starter Kit documentation
-- Arduino IDE and Arduino documentation
+## 12. Sources and AI Tools
+
+- Arduino documentation
 - Node-RED documentation
-- Node-RED Dashboard documentation
-- ChatGPT – used for learning, troubleshooting and development guidance
+- DHT11 sensor documentation
+- GSR sensor documentation
+- ChatGPT – used for guidance, troubleshooting and project documentation
